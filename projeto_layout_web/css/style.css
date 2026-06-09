@@ -11,3 +11,14 @@ h3{
     text-transform: uppercase;
     color: #f36f43;
 }
+
+label{
+    display: block;
+    padding: 5px 0px;
+
+}
+
+input{
+    display: block;
+    margin: 10px 0px;
+}
